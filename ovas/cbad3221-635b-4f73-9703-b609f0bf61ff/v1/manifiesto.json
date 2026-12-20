@@ -1,0 +1,20 @@
+{
+  "formato": "ovas-publicadas/v1",
+  "ova_id": "cbad3221-635b-4f73-9703-b609f0bf61ff",
+  "nombre_cuento": "Cuento de prueba",
+  "version": 1,
+  "banda": "1-2",
+  "icono": "📚",
+  "descripcion": "",
+  "creado_por": "Admin",
+  "publicado_en": null,
+  "revisado_en": null,
+  "generado_en": "2026-12-20T17:24:33.596Z",
+  "base_url": "https://ovasdelectura-materiales.netlify.app/ovas/cbad3221-635b-4f73-9703-b609f0bf61ff/v1/",
+  "config": {
+    "ruta": "config.json",
+    "bytes": 167,
+    "sha256": "6b71623f0b401c9a1147c1a1b739c5d0fdad702acac7b27b4e9c55b062812957"
+  },
+  "archivos": []
+}

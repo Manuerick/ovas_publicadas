@@ -1,0 +1,744 @@
+{
+  "meta": {
+    "autor": "Manuel Antonio Manayay Callaca",
+    "icono": "📚",
+    "titulo": "EL FUEGO DEL AÑO VIEJO",
+    "portada": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/39089ddd-f93a-4376-aa94-874f25a391bb/r0.7500_1796938549147.webp",
+    "descripcion": "Lectura sobre los valores"
+  },
+  "sopa": {
+    "palabras": [
+      "mendigo",
+      "fuego",
+      "viejo",
+      "arriero",
+      "caballo",
+      "esposa",
+      "estera"
+    ]
+  },
+  "banda": "3-4",
+  "pares": {
+    "imagenes": [
+      "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/pares/pares_1.webp",
+      "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/pares/pares_2.webp",
+      "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/pares/pares_3.webp",
+      "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/pares/pares_4.webp",
+      "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/pares/pares_5.webp",
+      "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/pares/pares_6.webp",
+      "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/pares/pares_7.webp",
+      "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/pares/pares_8.webp",
+      "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/pares/pares_9.webp"
+    ]
+  },
+  "pesos": {
+    "sopa": 1,
+    "pares": 1,
+    "puzle": 1,
+    "ruleta": 1,
+    "lectura": 0,
+    "ahorcado": 1,
+    "simondice": 1,
+    "unirmitades": 1,
+    "ordenasucesos": 1,
+    "verdaderofalso": 1,
+    "resumencorrecto": 1,
+    "clasificaciontexto": 1,
+    "completaroraciones": 1,
+    "clasificacionimagen": 1,
+    "identificacionvisual": 1
+  },
+  "puzle": {
+    "focoY": 0.5,
+    "imagen": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/puzle/puzle.webp"
+  },
+  "ruleta": {
+    "preguntas": [
+      {
+        "correcta": 1,
+        "opciones": [
+          "CAMPESINO",
+          "ARRIERO",
+          "CARPINTERO",
+          "PESCADOR"
+        ],
+        "pregunta": "¿QUÉ OFICIO TENÍA EL PROTAGONISTA DEL CUENTO?"
+      },
+      {
+        "correcta": 2,
+        "opciones": [
+          "PORQUE HABÍA VENDIDO TODA SU MERCANCÍA EN EL PUEBLO",
+          "PORQUE SE LE CAYÓ LA CARGA AL CRUZAR EL RÍO",
+          "PORQUE NO TENÍA TRABAJO, A PESAR DE QUE AL DÍA SIGUIENTE COMENZARÍA EL AÑO NUEVO",
+          "PORQUE PRESTÓ SU CARGA A OTRO VIAJERO"
+        ],
+        "pregunta": "¿POR QUÉ REGRESABA EL ARRIERO A SU CASA SIN CARGA EN EL CABALLO?"
+      },
+      {
+        "correcta": 1,
+        "opciones": [
+          "SENTADO EN LA PLAZA DEL PUEBLO",
+          "TIRADO A LA SOMBRA DE LOS PINOS QUE FLANQUEABAN EL CAMINO",
+          "ESCONDIDO DENTRO DE UNA CUEVA",
+          "CAMINANDO CERCA DE UN RÍO"
+        ],
+        "pregunta": "¿DÓNDE ENCONTRÓ EL ARRIERO AL MENDIGO QUE GEMÍA?"
+      },
+      {
+        "correcta": 0,
+        "opciones": [
+          "LO ACOSTARON SOBRE UNA ESTERA EN EL SUELO Y ATIZARON EL FUEGO HASTA RECIBIR EL AÑO NUEVO",
+          "LO ACOSTARON EN SU CAMA Y LE PREPARARON UNA ABUNDANTE CENA",
+          "LO LLEVARON A CASA DE UN VECINO CON MÁS RECURSOS",
+          "LO DEJARON DURMIENDO EN EL ESTABLO JUNTO AL CABALLO"
+        ],
+        "pregunta": "¿QUÉ HICIERON EL ARRIERO Y SU ESPOSA CUANDO LLEVARON AL MENDIGO A SU CASA?"
+      },
+      {
+        "correcta": 2,
+        "opciones": [
+          "PORQUE HABÍA UN TOQUE DE QUEDA EN LA PROVINCIA",
+          "PORQUE EL MENDIGO NO TENÍA HAMBRE",
+          "PORQUE ERAN MUY POBRES Y NO CONTABAN CON COMIDA PARA OFRECERLE",
+          "PORQUE TODAS LAS TIENDAS ESTABAN CERRADAS POR VACACIONES"
+        ],
+        "pregunta": "¿POR QUÉ NO TENÍAN NADA QUE DARLE AL MENDIGO DURANTE LA NOCHE?"
+      },
+      {
+        "correcta": 1,
+        "opciones": [
+          "QUE EL MENDIGO YA SE HABÍA IDO TEMPRANO SIN DESPEDIRSE",
+          "QUE EL MENDIGO NO CONTESTABA AL TRATAR DE DESPERTARLO Y ESTABA FRÍO",
+          "QUE EL MENDIGO ESTABA PREPARANDO EL DESAYUNO",
+          "QUE EL MENDIGO SE HABÍA MUDADO A LA CAMA"
+        ],
+        "pregunta": "¿QUÉ NOTARON EL ARRIERO Y SU ESPOSA A LA MAÑANA SIGUIENTE CUANDO EL SOL YA ESTABA ALTO?"
+      },
+      {
+        "correcta": 2,
+        "opciones": [
+          "UNA BOLSA LLENA DE MONEDAS DE PLATA",
+          "UN MAPA DE LA PROVINCIA",
+          "UN GRAN TROZO DE ORO EN EL LUGAR DEL MENDIGO",
+          "UNA CARTA DE AGRADECIMIENTO"
+        ],
+        "pregunta": "¿QUÉ ENCONTRARON AL LEVANTAR LA COBIJA DE PAJA CON LA QUE HABÍAN CUBIERTO AL MENDIGO?"
+      },
+      {
+        "correcta": 1,
+        "opciones": [
+          "TUVIERON QUE IRSE A VIVIR A OTRA PROVINCIA",
+          "EL ARRIERO SE VOLVIÓ INMENSAMENTE RICO EN UN INSTANTE Y VIVIERON FELICES ÉL Y SU ESPOSA",
+          "PERDIERON SU CABALLO PERO CONSIGUIERON UN NUEVO TRABAJO",
+          "COMPARTIERON TODO CON LOS VECINOS Y SIGUIERON IGUAL QUE ANTES"
+        ],
+        "pregunta": "¿CÓMO TERMINÓ LA HISTORIA PARA EL ARRIERO Y SU ESPOSA?"
+      }
+    ]
+  },
+  "ajustes": {
+    "pesos": {
+      "sopa": 1,
+      "pares": 1,
+      "puzle": 1,
+      "ruleta": 1,
+      "lectura": 0,
+      "ahorcado": 1,
+      "simondice": 1,
+      "unirmitades": 1,
+      "ordenasucesos": 1,
+      "verdaderofalso": 1,
+      "resumencorrecto": 1,
+      "clasificaciontexto": 1,
+      "completaroraciones": 1,
+      "clasificacionimagen": 1,
+      "identificacionvisual": 1
+    },
+    "modo_feedback": "evaluacion",
+    "tiempo_dobles": 40,
+    "simon_intentos": 2,
+    "simon_segundos": 120,
+    "tiempo_lectura": 600,
+    "delay_boton_siguiente": 5
+  },
+  "lectura": {
+    "autor": "Manuel Antonio Manayay Callaca",
+    "imagen": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/44a56485-8bfe-40c0-ac6b-ebb04a355d37/r0.7762_1796938577150.webp",
+    "titulo": "EL FUEGO DEL AÑO VIEJO",
+    "parrafos": [
+      "Una vez, en una provincia, vivía un pobre arriero. A pesar de que al día siguiente comenzaría el año nuevo, éste no tenía trabajo. Al regresar a su casa con su caballo sin carga, se topó con un pobre mendigo que gemía tirado a la sombra de los pinos que flanqueaban el camino. \"¡Mira, hay alguien más desgraciado que yo!\", se dijo, y pensó que debía ayudarlo.",
+      "Sentó al hombre en el lomo del caballo, que afortunadamente venía vacío, y se encaminó a su casa. Ayudado por su esposa, acostó al mendigo sobre una estera extendida en el suelo. No tenía nada que darle, pero atizaron el fuego y así siguieron hasta recibir el año nuevo. Por la mañana, aunque el sol ya estaba alto, el mendigo seguía durmiendo. Se acercaron y trataron de despertarlo, pero no contestó. Se sorprendieron de encontrarlo frío. Al levantar la cobija de paja con que lo habían cubierto, en el lugar del mendigo hallaron un gran trozo de oro.",
+      "El arriero se volvió inmensamente rico en un instante, y así vivieron felices él y su esposa."
+    ]
+  },
+  "version": 1,
+  "_galeria": [
+    {
+      "id": "3298f558-f478-4462-a653-5b0be454cef9",
+      "nombre": "caballo",
+      "maestra": {
+        "ruta": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/3298f558-f478-4462-a653-5b0be454cef9/maestra.webp",
+        "thumb": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/3298f558-f478-4462-a653-5b0be454cef9/miniatura.webp",
+        "ancho": 400,
+        "alto": 400
+      },
+      "recortes": {
+        "1.0000": {
+          "h": 800,
+          "w": 800,
+          "rect": {
+            "h": 0.7518796992481204,
+            "w": 0.7518796992481204,
+            "x": 0.15184700882641383,
+            "y": 0.16001961425302383
+          },
+          "ruta": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/3298f558-f478-4462-a653-5b0be454cef9/r1.0000_1797198722870.webp",
+          "actualizado": 1797198723614
+        }
+      }
+    },
+    {
+      "id": "e6a449b8-4b58-451f-a519-b0521cf7eac1",
+      "nombre": "fuego4",
+      "maestra": {
+        "ruta": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/e6a449b8-4b58-451f-a519-b0521cf7eac1/maestra.webp",
+        "thumb": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/e6a449b8-4b58-451f-a519-b0521cf7eac1/miniatura.webp",
+        "ancho": 480,
+        "alto": 480
+      },
+      "recortes": {
+        "1.0000": {
+          "h": 800,
+          "w": 800,
+          "rect": {
+            "h": 1,
+            "w": 1,
+            "x": 0,
+            "y": 0
+          },
+          "ruta": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/e6a449b8-4b58-451f-a519-b0521cf7eac1/r1.0000_1797198736414.webp",
+          "actualizado": 1797198737092
+        }
+      }
+    },
+    {
+      "id": "d8bdab73-7361-4880-b69e-0e4cdf0245c5",
+      "nombre": "granjero2",
+      "maestra": {
+        "ruta": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/d8bdab73-7361-4880-b69e-0e4cdf0245c5/maestra.webp",
+        "thumb": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/d8bdab73-7361-4880-b69e-0e4cdf0245c5/miniatura.webp",
+        "ancho": 234,
+        "alto": 350
+      },
+      "recortes": {
+        "1.0000": {
+          "h": 800,
+          "w": 800,
+          "rect": {
+            "h": 1,
+            "w": 1,
+            "x": 0,
+            "y": 0
+          },
+          "ruta": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/d8bdab73-7361-4880-b69e-0e4cdf0245c5/r1.0000_1797222075283.webp",
+          "actualizado": 1797222075656
+        }
+      }
+    },
+    {
+      "id": "6603f559-3d03-47b4-8279-f065b1164933",
+      "nombre": "llama",
+      "maestra": {
+        "ruta": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/6603f559-3d03-47b4-8279-f065b1164933/maestra.webp",
+        "thumb": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/6603f559-3d03-47b4-8279-f065b1164933/miniatura.webp",
+        "ancho": 350,
+        "alto": 350
+      },
+      "recortes": {
+        "1.0000": {
+          "h": 800,
+          "w": 800,
+          "rect": {
+            "h": 1,
+            "w": 1,
+            "x": 0,
+            "y": 0
+          },
+          "ruta": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/6603f559-3d03-47b4-8279-f065b1164933/r1.0000_1797198805729.webp",
+          "actualizado": 1797198806199
+        }
+      }
+    },
+    {
+      "id": "e4efff9b-090c-4837-b623-ae8517848be7",
+      "nombre": "lobo",
+      "maestra": {
+        "ruta": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/e4efff9b-090c-4837-b623-ae8517848be7/maestra.webp",
+        "thumb": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/e4efff9b-090c-4837-b623-ae8517848be7/miniatura.webp",
+        "ancho": 360,
+        "alto": 360
+      },
+      "recortes": {
+        "1.0000": {
+          "h": 800,
+          "w": 800,
+          "rect": {
+            "h": 1,
+            "w": 1,
+            "x": 0,
+            "y": 0
+          },
+          "ruta": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/e4efff9b-090c-4837-b623-ae8517848be7/r1.0000_1797198866952.webp",
+          "actualizado": 1797198867350
+        }
+      }
+    },
+    {
+      "id": "bda0827a-95e6-4fa2-ae80-3d4d3434e76a",
+      "nombre": "ninos",
+      "maestra": {
+        "ruta": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/bda0827a-95e6-4fa2-ae80-3d4d3434e76a/maestra.webp",
+        "thumb": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/bda0827a-95e6-4fa2-ae80-3d4d3434e76a/miniatura.webp",
+        "ancho": 360,
+        "alto": 360
+      },
+      "recortes": {
+        "1.0000": {
+          "h": 800,
+          "w": 800,
+          "rect": {
+            "h": 1,
+            "w": 1,
+            "x": 0,
+            "y": 0
+          },
+          "ruta": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/bda0827a-95e6-4fa2-ae80-3d4d3434e76a/r1.0000_1797198818267.webp",
+          "actualizado": 1797198818918
+        }
+      }
+    },
+    {
+      "id": "c56074b7-cc34-4113-8cfe-bc4a1922fa7f",
+      "nombre": "oro",
+      "maestra": {
+        "ruta": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/c56074b7-cc34-4113-8cfe-bc4a1922fa7f/maestra.webp",
+        "thumb": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/c56074b7-cc34-4113-8cfe-bc4a1922fa7f/miniatura.webp",
+        "ancho": 500,
+        "alto": 500
+      },
+      "recortes": {
+        "1.0000": {
+          "h": 800,
+          "w": 800,
+          "rect": {
+            "h": 0.8849557522123895,
+            "w": 0.8849557522123895,
+            "x": 0.05752212389380516,
+            "y": 0.05752212389380516
+          },
+          "ruta": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/c56074b7-cc34-4113-8cfe-bc4a1922fa7f/r1.0000_1797198768819.webp",
+          "actualizado": 1797198769408
+        }
+      }
+    },
+    {
+      "id": "8eebfae9-e39c-4728-9a7d-9b22127a9d79",
+      "nombre": "padre",
+      "maestra": {
+        "ruta": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/8eebfae9-e39c-4728-9a7d-9b22127a9d79/maestra.webp",
+        "thumb": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/8eebfae9-e39c-4728-9a7d-9b22127a9d79/miniatura.webp",
+        "ancho": 350,
+        "alto": 350
+      },
+      "recortes": {
+        "1.0000": {
+          "h": 800,
+          "w": 800,
+          "rect": {
+            "h": 0.8620689655172413,
+            "w": 0.8620689655172413,
+            "x": 0.06896551724137923,
+            "y": 0.06896551724137923
+          },
+          "ruta": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/8eebfae9-e39c-4728-9a7d-9b22127a9d79/r1.0000_1797198937912.webp",
+          "actualizado": 1797198940667
+        }
+      }
+    },
+    {
+      "id": "3656c6bd-1e79-471f-8c5f-34c679e086c9",
+      "nombre": "perro5",
+      "maestra": {
+        "ruta": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/3656c6bd-1e79-471f-8c5f-34c679e086c9/maestra.webp",
+        "thumb": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/3656c6bd-1e79-471f-8c5f-34c679e086c9/miniatura.webp",
+        "ancho": 400,
+        "alto": 400
+      },
+      "recortes": {
+        "1.0000": {
+          "h": 800,
+          "w": 800,
+          "rect": {
+            "h": 1,
+            "w": 1,
+            "x": 0,
+            "y": 0
+          },
+          "ruta": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/3656c6bd-1e79-471f-8c5f-34c679e086c9/r1.0000_1797198983755.webp",
+          "actualizado": 1797198984416
+        }
+      }
+    },
+    {
+      "id": "548e9a08-af99-493a-b16c-f92bdb256c9b",
+      "nombre": "pobre",
+      "maestra": {
+        "ruta": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/548e9a08-af99-493a-b16c-f92bdb256c9b/maestra.webp",
+        "thumb": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/548e9a08-af99-493a-b16c-f92bdb256c9b/miniatura.webp",
+        "ancho": 625,
+        "alto": 625
+      },
+      "recortes": {
+        "1.0000": {
+          "h": 800,
+          "w": 800,
+          "rect": {
+            "h": 1,
+            "w": 1,
+            "x": 0,
+            "y": 0
+          },
+          "ruta": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/548e9a08-af99-493a-b16c-f92bdb256c9b/r1.0000_1797198847279.webp",
+          "actualizado": 1797198848357
+        }
+      }
+    },
+    {
+      "id": "44a56485-8bfe-40c0-ac6b-ebb04a355d37",
+      "nombre": "viejo",
+      "maestra": {
+        "ruta": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/44a56485-8bfe-40c0-ac6b-ebb04a355d37/maestra.webp",
+        "thumb": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/44a56485-8bfe-40c0-ac6b-ebb04a355d37/miniatura.webp",
+        "ancho": 1241,
+        "alto": 1754
+      },
+      "recortes": {
+        "0.7762": {
+          "h": 1546,
+          "w": 1200,
+          "rect": {
+            "h": 0.9398533067554686,
+            "w": 1,
+            "x": 0,
+            "y": 0.03211650598477758
+          },
+          "ruta": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/44a56485-8bfe-40c0-ac6b-ebb04a355d37/r0.7762_1796938577150.webp",
+          "actualizado": 1796938577859
+        }
+      }
+    },
+    {
+      "id": "39089ddd-f93a-4376-aa94-874f25a391bb",
+      "nombre": "viejo12",
+      "maestra": {
+        "ruta": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/39089ddd-f93a-4376-aa94-874f25a391bb/maestra.webp",
+        "thumb": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/39089ddd-f93a-4376-aa94-874f25a391bb/miniatura.webp",
+        "ancho": 851,
+        "alto": 604
+      },
+      "recortes": {
+        "0.7500": {
+          "h": 800,
+          "w": 600,
+          "rect": {
+            "h": 1,
+            "w": 0.5323149236192714,
+            "x": 0.4375108567925203,
+            "y": 0
+          },
+          "ruta": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/39089ddd-f93a-4376-aa94-874f25a391bb/r0.7500_1796938549147.webp",
+          "actualizado": 1796938549642
+        }
+      }
+    }
+  ],
+  "ahorcado": {
+    "pista": "¿Qué animal tenía el arriero?",
+    "palabra": "Un caballo"
+  },
+  "simondice": {
+    "imagenes": [
+      "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/simon/simon_1.webp",
+      "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/simon/simon_2.webp",
+      "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/simon/simon_3.webp",
+      "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/simon/simon_4.webp",
+      "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/c56074b7-cc34-4113-8cfe-bc4a1922fa7f/r1.0000_1797198768819.webp",
+      "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/d8bdab73-7361-4880-b69e-0e4cdf0245c5/r1.0000_1797222075283.webp"
+    ],
+    "intentos": 2,
+    "segundos": 120
+  },
+  "unirmitades": {
+    "pares": [
+      {
+        "f": "COMENZARÍA EL AÑO NUEVO,",
+        "i": "A PESAR DE QUE AL DÍA SIGUIENTE"
+      },
+      {
+        "f": "CON SU CABALLO SIN CARGA",
+        "i": "AL REGRESAR A SU CASA"
+      },
+      {
+        "f": "A LA SOMBRA DE LOS PINOS QUE FLANQUEABAN EL CAMINO",
+        "i": "UN POBRE MENDIGO QUE GEMÍA TIRADO"
+      },
+      {
+        "f": "LOMO DEL CABALLO",
+        "i": "SENTÓ AL HOMBRE EN EL"
+      }
+    ]
+  },
+  "ordenasucesos": {
+    "sucesos": [
+      "UNA VEZ, EN UNA PROVINCIA, VIVÍA UN POBRE ARRIERO. A PESAR DE QUE AL DÍA SIGUIENTE COMENZARÍA EL AÑO NUEVO, ÉSTE NO TENÍA TRABAJO.",
+      "SE TOPÓ CON UN POBRE MENDIGO QUE GEMÍA TIRADO A LA SOMBRA DE LOS PINOS QUE FLANQUEABAN EL CAMINO.",
+      "\"¡MIRA, HAY ALGUIEN MÁS DESGRACIADO QUE YO!\", SE DIJO, Y PENSÓ QUE DEBÍA AYUDARLO.",
+      "SENTÓ AL HOMBRE EN EL LOMO DEL CABALLO, QUE AFORTUNADAMENTE VENÍA VACÍO, Y SE ENCAMINÓ A SU CASA.",
+      "AYUDADO POR SU ESPOSA, ACOSTÓ AL MENDIGO SOBRE UNA ESTERA EXTENDIDA EN EL SUELO. NO TENÍA NADA QUE DARLE, PERO ATIZARON EL FUEGO Y ASÍ SIGUIERON HASTA RECIBIR EL AÑO NUEVO.",
+      "SE ACERCARON Y TRATARON DE DESPERTARLO, PERO NO CONTESTÓ. SE SORPRENDIERON DE ENCONTRARLO FRÍO."
+    ]
+  },
+  "verdaderofalso": {
+    "afirmaciones": [
+      {
+        "texto": "UNA VEZ, EN UNA PROVINCIA, VIVÍA UN POBRE HERRERO",
+        "correcta": false
+      },
+      {
+        "texto": "AL DÍA SIGUIENTE COMENZARÍA EL AÑO NUEVO",
+        "correcta": true
+      },
+      {
+        "texto": "AL REGRESAR A SU CASA CON SU CABALLO SIN CARGA",
+        "correcta": true
+      },
+      {
+        "texto": "\"¡MIRA, HAY ALGUIEN MÁS AFORTUNADO QUE YO!",
+        "correcta": false
+      },
+      {
+        "texto": "SENTÓ AL HOMBRE EN EL LOMO DEL BURRO",
+        "correcta": false
+      },
+      {
+        "texto": "QUE AFORTUNADAMENTE VENÍA VACÍO, Y SE ENCAMINÓ A SU CASA.",
+        "correcta": true
+      },
+      {
+        "texto": "AYUDADO POR SU ESPOSA, ACOSTÓ AL MENDIGO SOBRE UNA ESTERA EXTENDIDA EN EL SUELO",
+        "correcta": true
+      },
+      {
+        "texto": "ATIZARON EL FUEGO Y ASÍ SIGUIERON HASTA RECIBIR LA NAVIDAD",
+        "correcta": false
+      }
+    ]
+  },
+  "pesos_actividad": {
+    "1": 0,
+    "2": 1,
+    "3": 1,
+    "7": 1,
+    "8": 1,
+    "9": 1,
+    "10": 1,
+    "11": 1,
+    "13": 1,
+    "14": 1,
+    "15": 1,
+    "16": 1,
+    "18": 1,
+    "19": 1,
+    "20": 1
+  },
+  "resumencorrecto": {
+    "resumenes": [
+      {
+        "texto": "EN LA VÍSPERA DE AÑO NUEVO, UN POBRE ARRIERO SIN TRABAJO ENCONTRÓ EN EL CAMINO A UN MENDIGO ENFERMO Y DECIDIÓ LLEVARLO A SU HOGAR EN SU CABALLO. JUNTO CON SU ESPOSA, LE DIERON DE CENAR Y LO ABRIGARON JUNTO AL FUEGO DURANTE TODA LA NOCHE PARA QUE RECUPERARA SUS FUERZAS. A LA MAÑANA SIGUIENTE, AL VER QUE EL ANCIANO SE SENTÍA MUCHO MEJOR, ESTE LES AGRADECIÓ EL GESTO ENTREGÁNDOLES UNA BOLSA LLENA DE MONEDAS DE ORO, LO QUE PERMITIÓ QUE LA PAREJA VIVIERA FELIZ PARA SIEMPRE.",
+        "correcto": false
+      },
+      {
+        "texto": "UN DÍA ANTES DE AÑO NUEVO, UN ARRIERO QUE NO TENÍA TRABAJO HALLÓ A UN MENDIGO QUEJÁNDOSE BAJO LOS PINOS Y LO LLEVÓ A SU CASA EN SU CABALLO SIN CARGA. COMO NO TENÍAN COMIDA QUE OFRECERLE, ÉL Y SU ESPOSA MANTUVIERON EL FUEGO ENCENDIDO HASTA LA LLEGADA DEL NUEVO AÑO PARA DARLE CALOR. A LA MAÑANA SIGUIENTE, AL INTENTAR DESPERTARLO, NOTARON QUE ESTABA FRÍO Y, AL LEVANTAR LA COBIJA DE PAJA QUE LO CUBRÍA, DESCUBRIERON UN GRAN TROZO DE ORO EN SU LUGAR, VOLVIÉNDOSE RICOS AL INSTANTE.",
+        "correcto": true
+      },
+      {
+        "texto": "A POCOS DÍAS DE TERMINAR EL AÑO, UN ARRIERO QUE REGRESABA DE TRABAJAR ENCONTRÓ A UN HOMBRE HERIDO EN EL BOSQUE Y LO TRASLADÓ EN SU CARRETA HASTA SU CASA. ALLÍ, SU ESPOSA LO ACOSTÓ EN UNA CAMA Y LE PREPARÓ UNA SOPA CALIENTE MIENTRAS ATIZABAN LA CHIMENEA HASTA EL AMANECER. AL DÍA SIGUIENTE, EL MENDIGO HABÍA DESAPARECIDO SIN DEJAR RASTRO, PERO DEJÓ ESCONDIDO DEBAJO DE LA ALMOHADA UN GRAN TROZO DE ORO CON EL QUE EL MATRIMONIO SALIÓ DE LA POBREZA.",
+        "correcto": false
+      }
+    ]
+  },
+  "clasificaciontexto": {
+    "textos": [
+      {
+        "texto": "AL REGRESAR A SU CASA CON SU CABALLO SIN CARGA",
+        "cajaCorrecta": 1
+      },
+      {
+        "texto": "SENTÓ AL HOMBRE EN EL LOMO DEL CABALLO,",
+        "cajaCorrecta": 1
+      },
+      {
+        "texto": "EN EL LUGAR DEL MENDIGO HALLARON UN GRAN TROZO DE ORO",
+        "cajaCorrecta": 1
+      },
+      {
+        "texto": "UNA VEZ, EN UNA PROVINCIA, VIVÍA UN RICO ARRIERO",
+        "cajaCorrecta": 2
+      },
+      {
+        "texto": "SE TOPÓ CON UN POBRE MENDIGO QUE ESTABA AL LADO DE LA PLAYA",
+        "cajaCorrecta": 2
+      },
+      {
+        "texto": "POR LA NOCHE, AUNQUE LA LUNA YA ESTABA ALTA",
+        "cajaCorrecta": 2
+      }
+    ]
+  },
+  "completaroraciones": {
+    "oraciones": [
+      {
+        "partes": [
+          "SENTÓ AL HOMBRE EN EL ",
+          " DEL ",
+          ""
+        ],
+        "pistas": [
+          "ESPALDA DEL ANIMAL",
+          "ANIMAL DE CARGA"
+        ],
+        "respuestas": [
+          "LOMO",
+          "CABALLO"
+        ],
+        "largosPista": [
+          4,
+          7
+        ]
+      },
+      {
+        "partes": [
+          "AL REGRESAR A SU ",
+          " CON SU CABALLO SIN ",
+          ""
+        ],
+        "pistas": [
+          "VIVIENDA",
+          "PESO A TRANSPORTAR"
+        ],
+        "respuestas": [
+          "CASA",
+          "CARGA"
+        ],
+        "largosPista": [
+          4,
+          5
+        ]
+      },
+      {
+        "partes": [
+          "SE TOPÓ CON UN POBRE ",
+          " QUE GEMÍA TIRADO A LA SOMBRA DE LOS PINOS QUE FLANQUEABAN EL ",
+          ""
+        ],
+        "pistas": [
+          "PERSONA QUE PIDE AYUDA",
+          "ESPACIO PARA TRANSITAR"
+        ],
+        "respuestas": [
+          "MENDIGO",
+          "CAMINO"
+        ],
+        "largosPista": [
+          7,
+          6
+        ]
+      },
+      {
+        "partes": [
+          "PERO ATIZARON EL ",
+          " Y ASÍ SIGUIERON HASTA RECIBIR EL AÑO ",
+          ""
+        ],
+        "pistas": [
+          "ELEMENTO CALIENTE",
+          "FIESTA DE FIN DE AÑO"
+        ],
+        "respuestas": [
+          "FUEGO",
+          "NUEVO"
+        ],
+        "largosPista": [
+          5,
+          5
+        ]
+      }
+    ]
+  },
+  "clasificacionimagen": {
+    "imagenes": [
+      {
+        "caja": 1,
+        "archivo": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/8eebfae9-e39c-4728-9a7d-9b22127a9d79/r1.0000_1797198937912.webp"
+      },
+      {
+        "caja": 1,
+        "archivo": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/3298f558-f478-4462-a653-5b0be454cef9/r1.0000_1797198722870.webp"
+      },
+      {
+        "caja": 1,
+        "archivo": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/c56074b7-cc34-4113-8cfe-bc4a1922fa7f/r1.0000_1797198768819.webp"
+      },
+      {
+        "caja": 2,
+        "archivo": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/3656c6bd-1e79-471f-8c5f-34c679e086c9/r1.0000_1797198983755.webp"
+      },
+      {
+        "caja": 2,
+        "archivo": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/6603f559-3d03-47b4-8279-f065b1164933/r1.0000_1797198805729.webp"
+      },
+      {
+        "caja": 2,
+        "archivo": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/e4efff9b-090c-4837-b623-ae8517848be7/r1.0000_1797198866952.webp"
+      }
+    ]
+  },
+  "identificacionvisual": {
+    "imagenes": [
+      {
+        "archivo": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/548e9a08-af99-493a-b16c-f92bdb256c9b/r1.0000_1797198847279.webp",
+        "correcta": true
+      },
+      {
+        "archivo": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/e6a449b8-4b58-451f-a519-b0521cf7eac1/r1.0000_1797198736414.webp",
+        "correcta": true
+      },
+      {
+        "archivo": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/c56074b7-cc34-4113-8cfe-bc4a1922fa7f/r1.0000_1797198768819.webp",
+        "correcta": true
+      },
+      {
+        "archivo": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/6603f559-3d03-47b4-8279-f065b1164933/r1.0000_1797198805729.webp",
+        "correcta": false
+      },
+      {
+        "archivo": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/bda0827a-95e6-4fa2-ae80-3d4d3434e76a/r1.0000_1797198818267.webp",
+        "correcta": false
+      },
+      {
+        "archivo": "https://ovasdelectura-materiales.netlify.app/ovas/279c341b-ca4b-4411-9c93-e0bc7fba92cd/v1/imagenes/galeria/e4efff9b-090c-4837-b623-ae8517848be7/r1.0000_1797198866952.webp",
+        "correcta": false
+      }
+    ]
+  }
+}
